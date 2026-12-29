@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة yubico_client للغة APL
 
 مكتبة yubico_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yubico_client`.
